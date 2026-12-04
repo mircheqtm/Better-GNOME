@@ -9,7 +9,7 @@ A focused appearance layer for GNOME: compact opaque headers, quieter controls, 
 ![mirc desktop Overview](docs/images/overview-actual.png)
 *Actual desktop capture supplied by the maintainer.*
 
-[Visual tour](docs/GALLERY.md) · [Every change](docs/CHANGES.md) · [Install / restore](docs/INSTALL.md) · [Contribute](CONTRIBUTING.md) · [Known limits](docs/LIMITATIONS.md)
+[Screenshots](#screenshots) · [Every change](docs/CHANGES.md) · [Install / restore](docs/INSTALL.md) · [Contribute](CONTRIBUTING.md) · [Known limits](docs/LIMITATIONS.md)
 
 ## Why I made this
 
@@ -71,6 +71,120 @@ See [contribution rules](CONTRIBUTING.md) and the [PR template](.github/PULL_REQ
 - [Architecture and integration boundaries](docs/ARCHITECTURE.md)
 - [Layout flag mappings](docs/FLAGS.md)
 - [Design concepts and selected directions](docs/DESIGN-PROPOSALS.md)
+
+## Screenshots
+
+All implementation captures are included below. Widget renders and actual application/desktop screenshots are labelled. Before images are shown where available; otherwise only after is shown.
+
+## Standard widgets — before and after
+
+Matched synthetic GTK/libadwaita windows with identical content. The before uses a clean default style.
+
+![Before — Standard widgets — before and after](docs/images/showcase-before.png)
+
+![After — Standard widgets — before and after](docs/images/showcase-after.png)
+
+### Window controls
+
+Real widget renders: normal and hover.
+
+![Before — Window controls](docs/images/buttons-normal.png)
+
+![After — Window controls](docs/images/buttons-hover.png)
+
+### GTK3 header
+
+Real GTK3 render. Historical before unavailable.
+
+![After — GTK3 header](docs/images/gtk3-normal.png)
+
+### Header actions
+
+Compact dialog actions. Historical before unavailable.
+
+![After — Header actions](docs/images/header-actions-check.png)
+
+### Header subtitles
+
+Secondary header text hidden. Historical before unavailable.
+
+![After — Header subtitles](docs/images/title-without-subtitle.png)
+
+### GTK popovers
+
+Real widget render. Historical before unavailable.
+
+![After — GTK popovers](docs/images/popover-check.png)
+
+### Navigation
+
+Real GTK4 widget renders before and after the navigation-marker change.
+
+![Before — Navigation](docs/images/sidebar-before-marker.png)
+
+![After — Navigation](docs/images/sidebar-gtk4.png)
+
+### Files
+
+Actual application captures with safe test folders. The selected-location marker is demonstrated separately above.
+
+![Before — Files](docs/images/files-actual.png)
+
+![After — Files](docs/images/files-navigation-after.png)
+
+### Compact controls and flat groups
+
+Real widget showcase containing switches, sliders, dropdowns and flat groups. Historical before unavailable.
+
+![After — Compact controls and flat groups](docs/images/strict-gtk4.png)
+
+### Accent picker
+
+Actual picker preview; changing the draft does not apply the theme.
+
+![After — Accent picker](docs/images/accent-picker.png)
+
+### Accent propagation
+
+Actual Settings Multitasking window captured during the Amber accent test. This is not the current blue accent.
+
+![After — Accent propagation](docs/images/multitasking.png)
+
+### Appearance panel
+
+Actual panel capture; the panel scrolls to reveal its remaining controls.
+
+![After — Appearance panel](docs/images/control-panel.png)
+
+![Appearance panel — lower controls](docs/images/control-panel-bottom.png)
+
+### Desktop captures supplied by the maintainer
+
+These are actual screenshots supplied for inclusion on 2026-12-04. They retain the desktop’s mixed English/Russian application locale; mirc’s own interface is English. Historical before images are unavailable.
+
+#### Top panel, layout flag and charging indicator
+
+![Top panel, layout flag and charging indicator](docs/images/panel-actual.png)
+
+#### Quick Settings and unified menu tiles
+
+![Quick Settings and unified menu tiles](docs/images/quick-settings-actual.png)
+
+#### Calendar, notifications and media controls
+
+![Calendar, notifications and media controls](docs/images/notifications-actual.png)
+
+#### Overview, wallpaper blur and transparent dock
+
+![Overview, wallpaper blur and transparent dock](docs/images/overview-actual.png)
+
+#### Settings Appearance and custom accent integration
+
+![Settings Appearance and custom accent integration](docs/images/appearance-actual.png)
+
+#### Files navigation with the accent marker
+
+![Files navigation with the accent marker](docs/images/files-user-actual.png)
 
 ## Credits and license
 
