@@ -9,4 +9,4 @@
 - Audit generated resources and screenshots for personal information before publishing.
 - Add a release version, supported dependency versions, and a reproducible clean-session test report.
 
-The experimental source snapshot is public at https://github.com/mircheqtm/mirc. The checks above are still required before a stable release.
+The experimental source snapshot is public at https://github.com/mircheqtm/Better-GNOME. The checks above are still required before a stable release.

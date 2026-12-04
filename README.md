@@ -1,4 +1,4 @@
-# mirc
+# Better-GNOME
 
 **Less noise. Still Ubuntu.**
 
@@ -36,6 +36,8 @@ So this project is deliberately selective: thinner headers, smaller controls, le
 
 The [change catalogue](docs/CHANGES.md) links evidence for each area and labels their provenance. No concept image is presented as implementation proof. Read [why and how accents were reworked](docs/ACCENTS.md).
 
+The installed theme and runtime retain the internal name `mirc`; Better-GNOME is the public project name.
+
 ## Keep the identity
 
 Ubuntu icons and familiar workflows stay. This is a collection of targeted improvements, not a full imitation of another operating system. Custom-drawn applications may not follow GTK styling.
@@ -47,8 +49,8 @@ Features are controlled through the appearance panel. Shared surfaces and dimens
 Read [installation and complete rollback](docs/INSTALL.md) first. The installer is user-local and does not download dependencies. A compatible Blur my Shell and User Themes must already be installed.
 
 ```sh
-git clone https://github.com/mircheqtm/mirc.git
-cd mirc
+git clone https://github.com/mircheqtm/Better-GNOME.git
+cd Better-GNOME
 python3 tools/install.py --check
 python3 tools/install.py
 ```
