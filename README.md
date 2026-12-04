@@ -6,8 +6,14 @@ A focused appearance layer for GNOME: compact opaque headers, quieter controls, 
 
 > Experimental · developed on Ubuntu 26.04.1 / GNOME 50.1 / Wayland · no stable release yet
 
-![mirc desktop Overview](docs/images/overview-actual.png)
-*Actual desktop capture supplied by the maintainer.*
+## Before / after
+
+| Before | Better-GNOME |
+|---|---|
+| ![Settings before the redesign](docs/images/settings-before.jpg) | ![Settings with Better-GNOME](docs/images/settings-after.jpg) |
+
+Less visual weight: flat groups with fine separators, compact switches and sliders, a quieter navigation marker, and a thinner opaque header. The original comparison images were supplied by the maintainer; window sizes, scroll positions and setting values differ.
+
 
 [Screenshots](#screenshots) · [Every change](docs/CHANGES.md) · [Install / restore](docs/INSTALL.md) · [Contribute](CONTRIBUTING.md) · [Known limits](docs/LIMITATIONS.md)
 

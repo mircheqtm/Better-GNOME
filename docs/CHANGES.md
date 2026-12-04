@@ -38,6 +38,10 @@ Images below are real widget renders or actual Settings captures, not proof that
 
 The machine-specific laptop brightness/GRUB repair, application installation, disk cleanup, and personal workflow setup are deliberately excluded.
 
+## Settings comparison supplied by the maintainer
+
+[Before](images/settings-before.jpg) / [After](images/settings-after.jpg). These actual reference images show the same Settings page, with differing dimensions, scroll positions and setting values.
+
 ## Matched standard-widget reference
 
 These are matching synthetic GTK/libadwaita widget windows, not a recording of the user’s desktop. Baseline uses a clean default style; after uses mirc.
