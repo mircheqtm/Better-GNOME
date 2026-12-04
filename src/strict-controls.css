@@ -1,0 +1,32 @@
+/* Strict controls: small painted elements, standard widget interaction. */
+switch, switch:backdrop {
+ min-width: {{switch_width}}px; min-height: {{switch_height}}px;
+ padding: 1px; margin: 3px 0;
+ border: none; border-radius: 999px;
+ background: alpha(@mirc_text,0.17); box-shadow: none; font-size: 0;
+}
+switch:checked, switch:checked:backdrop { background: alpha(@mirc_accent,0.65); }
+switch:hover { background: alpha(@mirc_text,0.23); }
+switch:checked:hover { background: alpha(@mirc_accent,0.80); }
+switch slider, switch:checked slider, switch:backdrop slider {
+ min-width: {{switch_knob}}px; min-height: {{switch_knob}}px;
+ margin: 0; padding: 0; border: none; border-radius: 999px;
+ background: @mirc_text; box-shadow: none;
+}
+switch image { opacity: 0; min-width: 0; min-height: 0; }
+scale.horizontal trough { min-height: {{track}}px; min-width: 0; }
+scale.vertical trough { min-width: {{track}}px; min-height: 0; }
+scale trough { padding: 0; border: none; border-radius: 999px; background: alpha(@mirc_text,0.18); box-shadow: none; }
+scale highlight { min-width: 0; min-height: 0; border: none; border-radius: 999px; background: @mirc_accent; box-shadow: none; }
+scale slider, scale slider:hover, scale slider:active, scale slider:backdrop {
+ min-width: {{scale_knob}}px; min-height: {{scale_knob}}px;
+ margin: -4px; padding: 0; border: none; border-radius: 999px;
+ background: @mirc_accent; box-shadow: none;
+}
+scale:disabled, switch:disabled { opacity: 0.45; }
+dropdown > button, combobox > box > button.combo {
+ min-height: {{dropdown_height}}px; padding: 2px 8px;
+ border: none; border-radius: 7px;
+ background: alpha(@mirc_text,0.06); box-shadow: none;
+}
+dropdown > button:hover, combobox > box > button.combo:hover { background: alpha(@mirc_text,0.11); }

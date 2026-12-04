@@ -1,0 +1,18 @@
+/* Header actions must fit inside the compact header with breathing room. */
+headerbar button.text-button,
+headerbar button.suggested-action,
+headerbar button.destructive-action,
+headerbar button.flat,
+headerbar button.image-button,
+headerbar menubutton > button,
+headerbar.titlebar button.text-button,
+headerbar.titlebar button.suggested-action,
+headerbar.titlebar button.destructive-action {
+ min-height: {{height}}px; min-width: 24px;
+ padding: 0 10px; margin-top: 3px; margin-bottom: 3px;
+ border-radius: 8px; box-shadow: none;
+}
+headerbar button.image-button { padding-left: 5px; padding-right: 5px; }
+headerbar button label { padding-top: 0; padding-bottom: 0; margin-top: 0; margin-bottom: 0; }
+/* Minimum, not fixed height: tall/custom content may grow naturally. */
+headerbar, headerbar windowhandle > box { min-height: 34px; }

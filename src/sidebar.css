@@ -1,0 +1,61 @@
+/* mirc: neutral navigation selection, GTK3 and GTK4 */
+.navigation-sidebar > row,
+.navigation-sidebar row,
+.sidebar > row,
+.sidebar list > row,
+stacksidebar row,
+placessidebar row,
+list.navigation-sidebar > row { min-height: 32px; padding: 0 6px; margin: 1px 6px; border-radius: 4px; outline-style: none; outline-width: 0; outline-color: transparent; border: none; background-image: none; border-left: 2px solid transparent; box-shadow: none; color: @mirc_text; }
+.navigation-sidebar > row:hover:not(:selected),
+.navigation-sidebar row:hover:not(:selected),
+.sidebar > row:hover:not(:selected),
+.sidebar list > row:hover:not(:selected),
+stacksidebar row:hover:not(:selected),
+placessidebar row:hover:not(:selected),
+list.navigation-sidebar > row:hover:not(:selected) { background-color: alpha(@mirc_text,{{hover}}); background-image: none; }
+.navigation-sidebar > row:selected,
+.navigation-sidebar row:selected,
+.sidebar > row:selected,
+.sidebar list > row:selected,
+stacksidebar row:selected,
+placessidebar row:selected,
+list.navigation-sidebar > row:selected,
+.navigation-sidebar > row:selected:backdrop,
+.navigation-sidebar row:selected:backdrop,
+.sidebar > row:selected:backdrop,
+.sidebar list > row:selected:backdrop,
+stacksidebar row:selected:backdrop,
+placessidebar row:selected:backdrop,
+list.navigation-sidebar > row:selected:backdrop { background-color: transparent; background-image: none; color: @mirc_text; border-left: 2px solid @mirc_accent; box-shadow: none; }
+.navigation-sidebar > row:selected:hover,
+.navigation-sidebar row:selected:hover,
+.sidebar > row:selected:hover,
+.sidebar list > row:selected:hover,
+stacksidebar row:selected:hover,
+placessidebar row:selected:hover,
+list.navigation-sidebar > row:selected:hover { background-color: alpha(@mirc_text,{{hover}}); background-image: none; }
+.navigation-sidebar > row:selected label,
+.navigation-sidebar row:selected label,
+.sidebar > row:selected label,
+.sidebar list > row:selected label,
+stacksidebar row:selected label,
+placessidebar row:selected label,
+list.navigation-sidebar > row:selected label { color: @mirc_text; font-weight: 500; }
+.navigation-sidebar > row:selected image,
+.navigation-sidebar row:selected image,
+.sidebar > row:selected image,
+.sidebar list > row:selected image,
+stacksidebar row:selected image,
+placessidebar row:selected image,
+list.navigation-sidebar > row:selected image { color: @mirc_accent; }
+
+/* Files uses denser row children than Settings: restore comfortable navigation. */
+placessidebar row, .navigation-sidebar > row.sidebar-row, list.navigation-sidebar > row.sidebar-row { min-height: 32px; padding-top: 2px; padding-bottom: 2px; }
+
+.navigation-sidebar > row:selected:focus,
+.navigation-sidebar row:selected:focus,
+.sidebar > row:selected:focus,
+.sidebar list > row:selected:focus,
+stacksidebar row:selected:focus,
+placessidebar row:selected:focus,
+list.navigation-sidebar > row:selected:focus { outline: none; border-left: 2px solid @mirc_accent; box-shadow: none; }

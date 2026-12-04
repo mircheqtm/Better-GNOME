@@ -1,0 +1,97 @@
+/* One control treatment for GTK3 and GTK4, including inactive windows. */
+headerbar, headerbar:backdrop,
+.titlebar:not(headerbar), .titlebar:backdrop:not(headerbar) {
+ background: @mirc_window; box-shadow: none; border: none;
+}
+headerbar windowcontrols button,
+headerbar windowcontrols button:hover,
+headerbar windowcontrols button:active,
+headerbar windowcontrols button:backdrop,
+headerbar windowcontrols button.close:hover,
+headerbar button.titlebutton,
+headerbar button.titlebutton:hover,
+headerbar button.titlebutton:active,
+headerbar button.titlebutton:backdrop,
+headerbar button.titlebutton.close:hover,
+.titlebar button.titlebutton,
+.titlebar button.titlebutton:hover,
+.titlebar button.titlebutton:active,
+.titlebar button.titlebutton.close:hover {
+ background: transparent; border: none; box-shadow: none;
+ min-width: 24px; min-height: 24px; padding: 0; margin: 2px;
+ color: @mirc_text; transition: none;
+}
+headerbar windowcontrols button image,
+headerbar windowcontrols button:backdrop image,
+headerbar button.titlebutton image,
+.titlebar button.titlebutton image {
+ min-width: 20px; min-height: 20px; margin: 0; padding: 0;
+ border: none; border-radius: 999px;
+ background: transparent; box-shadow: none;
+ color: @mirc_text; -gtk-icon-shadow: none; transition: none;
+}
+headerbar windowcontrols button:hover image,
+headerbar windowcontrols button.close:hover image,
+headerbar button.titlebutton:hover image,
+headerbar button.titlebutton.close:hover image,
+.titlebar button.titlebutton:hover image,
+.titlebar button.titlebutton.close:hover image {
+ background: alpha(@mirc_text,0.20); color: @mirc_text;
+}
+headerbar windowcontrols button:active image,
+headerbar button.titlebutton:active image,
+.titlebar button.titlebutton:active image {
+ background: alpha(@mirc_text,0.28); color: @mirc_text;
+}
+/* GTK3 uses an extra titlebar class and themed background-image. */
+.background headerbar.titlebar,
+.background headerbar.titlebar:backdrop {
+ background-color: @mirc_window; background-image: none; border: none; box-shadow: none;
+}
+.background headerbar.titlebar button.titlebutton,
+.background headerbar.titlebar button.titlebutton:hover,
+.background headerbar.titlebar button.titlebutton:active,
+.background headerbar.titlebar button.titlebutton:backdrop {
+ background-color: transparent; background-image: none;
+ border: none; box-shadow: none; color: @mirc_text;
+}
+.background headerbar.titlebar button.titlebutton image {
+ background-color: transparent; background-image: none;
+ min-width: 20px; min-height: 20px; border-radius: 999px;
+}
+.background headerbar.titlebar button.titlebutton:hover image {
+ background-color: alpha(@mirc_text,0.20); background-image: none;
+}
+.background headerbar.titlebar button.titlebutton:active image {
+ background-color: alpha(@mirc_text,0.28); background-image: none;
+}
+
+/* Opaque unified titlebar, matching the window silhouette. */
+headerbar, headerbar:backdrop, headerbar.titlebar,
+.background headerbar.titlebar, .background headerbar.titlebar:backdrop,
+.titlebar:not(headerbar), .titlebar:backdrop:not(headerbar) {
+ background-color: @mirc_window; background-image: none;
+ border-top-left-radius: {{radius}}px; border-top-right-radius: {{radius}}px;
+ border-bottom-left-radius: 0; border-bottom-right-radius: 0;
+ padding-left: 8px; padding-right: 0;
+ border: none; box-shadow: none;
+}
+window.ssd-frame { border-radius: {{radius}}px; }
+window.maximized headerbar, window.fullscreen headerbar,
+window.maximized headerbar.titlebar, window.fullscreen headerbar.titlebar {
+ border-radius: 0;
+}
+/* Window controls must not inherit padding from header action buttons. */
+headerbar windowcontrols button.image-button,
+headerbar windowcontrols button.image-button:hover,
+headerbar windowcontrols button.image-button:active {
+ padding: 0; margin: 2px; min-width: 24px; min-height: 24px;
+}
+/* Match the compact end inset of the ChatGPT reference (~16px to X center). */
+headerbar windowcontrols.end { margin-right: 0; }
+headerbar.titlebar button.titlebutton.close,
+headerbar.titlebar button.titlebutton.close:hover,
+headerbar.titlebar button.titlebutton.close:active,
+headerbar.titlebar button.titlebutton.close:focus,
+headerbar.titlebar button.titlebutton.close:backdrop,
+headerbar.titlebar button.titlebutton.close:backdrop:hover { margin-right: 4px; }

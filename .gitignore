@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.log
+.state/
+accents/active.json
+accents/shell-watch-ready

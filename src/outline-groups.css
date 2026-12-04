@@ -1,0 +1,20 @@
+/* Flat settings groups: only a single-pixel separator between rows. */
+list.boxed-list, list.boxed-list-separate, .card {
+ background-color: transparent; background-image: none;
+ border: none; border-radius: 0; box-shadow: none;
+}
+list.boxed-list > row, list.boxed-list > row:backdrop,
+list.boxed-list-separate > row {
+ background-color: transparent; background-image: none;
+ border: none; border-radius: 0; box-shadow: none;
+}
+list.boxed-list > row + row,
+list.boxed-list > row:backdrop + row:backdrop,
+list.boxed-list-separate > row + row {
+ border-top: 1px solid alpha(@mirc_text,{{separator_alpha}});
+}
+list.boxed-list > row.activatable:hover,
+list.boxed-list-separate > row.activatable:hover {
+ background-color: alpha(@mirc_text,0.035);
+}
+list.boxed-list > row.activatable:active { background-color: alpha(@mirc_text,0.065); }

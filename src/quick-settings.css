@@ -1,0 +1,87 @@
+/* Quiet tiles. Keep geometry identical in all interaction states. */
+.quick-settings.quick-settings .quick-toggle {
+ border-radius: 12px; border: 1px solid transparent; box-shadow: none;
+ background-color: rgba(255,255,255,0.06) !important; color: @TEXT@ !important;
+}
+.quick-settings.quick-settings .quick-toggle:checked {
+ background-color: @TINT@ !important; border-color: @EDGE@; color: @TEXT@ !important;
+}
+.quick-settings.quick-settings .quick-toggle:checked StLabel { color: @TEXT@ !important; }
+.quick-settings.quick-settings .quick-toggle:checked StIcon { color: @ACCENT@ !important; }
+.quick-settings.quick-settings .quick-toggle:hover { background-color: rgba(255,255,255,0.10) !important; }
+.quick-settings.quick-settings .quick-toggle:checked:hover { background-color: @HOVER@ !important; }
+.quick-settings.quick-settings .quick-toggle-menu-button { background-color: transparent !important; border-radius: 10px; }
+.quick-settings.quick-settings .quick-toggle-menu-button:hover { background-color: rgba(255,255,255,0.08) !important; }
+.quick-settings-system-item.quick-settings-system-item .icon-button,
+.quick-settings-system-item.quick-settings-system-item .button,
+.quick-settings-system-item.quick-settings-system-item .power-item {
+ background-color: transparent !important; border: 1px solid transparent; box-shadow: none !important;
+}
+.quick-settings-system-item.quick-settings-system-item .icon-button:hover,
+.quick-settings-system-item.quick-settings-system-item .button:hover,
+.quick-settings-system-item.quick-settings-system-item .power-item:hover,
+.quick-settings-system-item.quick-settings-system-item .icon-button:focus,
+.quick-settings-system-item.quick-settings-system-item .button:focus,
+.quick-settings-system-item.quick-settings-system-item .power-item:focus {
+ background-color: rgba(255,255,255,0.06) !important; border-color: rgba(255,255,255,0.18); box-shadow: none !important;
+}
+
+/* Top actions live directly under Quick Settings on GNOME 50. */
+.quick-settings.quick-settings.quick-settings .icon-button,
+.quick-settings.quick-settings.quick-settings .power-item,
+.quick-settings.quick-settings.quick-settings .system-menu-action,
+.quick-settings.quick-settings.quick-settings .quick-settings-system-item .button {
+ background-color: transparent !important; background-image: none !important;
+ border: 1px solid transparent !important; box-shadow: none !important;
+}
+.quick-settings.quick-settings.quick-settings .icon-button:hover,
+.quick-settings.quick-settings.quick-settings .power-item:hover,
+.quick-settings.quick-settings.quick-settings .system-menu-action:hover,
+.quick-settings.quick-settings.quick-settings .quick-settings-system-item .button:hover,
+.quick-settings.quick-settings.quick-settings .icon-button:focus,
+.quick-settings.quick-settings.quick-settings .power-item:focus {
+ background-color: transparent !important; border-color: rgba(255,255,255,0.18) !important;
+}
+.quick-settings.quick-settings.quick-settings .quick-toggle-has-menu .quick-toggle-menu-button,
+.quick-settings.quick-settings.quick-settings .quick-toggle-has-menu .quick-toggle-menu-button:checked,
+.quick-settings.quick-settings.quick-settings .quick-toggle-has-menu .quick-toggle-menu-button:checked:hover,
+.quick-settings.quick-settings.quick-settings .quick-toggle-arrow,
+.quick-settings.quick-settings.quick-settings .quick-toggle-arrow:checked {
+ background-color: transparent !important; background-image: none !important;
+ color: @TEXT@ !important; box-shadow: none !important;
+}
+
+/* GNOME 50 QuickMenuToggle owns the surface; its two children do not. */
+.quick-settings.quick-settings.quick-settings .quick-toggle-has-menu {
+ background-color: rgba(255,255,255,0.06) !important;
+ background-image: none !important; border: 1px solid transparent;
+ border-radius: 12px; box-shadow: none !important; padding: 0;
+}
+.quick-settings.quick-settings.quick-settings .quick-toggle-has-menu:checked {
+ background-color: @TINT@ !important; border-color: @EDGE@;
+}
+.quick-settings.quick-settings.quick-settings .quick-toggle-has-menu .quick-toggle,
+.quick-settings.quick-settings.quick-settings .quick-toggle-has-menu .quick-toggle:checked,
+.quick-settings.quick-settings.quick-settings .quick-toggle-has-menu .quick-toggle:hover,
+.quick-settings.quick-settings.quick-settings .quick-toggle-has-menu .quick-toggle:checked:hover,
+.quick-settings.quick-settings.quick-settings .quick-toggle-has-menu .quick-toggle-menu-button,
+.quick-settings.quick-settings.quick-settings .quick-toggle-has-menu .quick-toggle-menu-button:hover,
+.quick-settings.quick-settings.quick-settings .quick-toggle-has-menu .quick-toggle-menu-button:focus,
+.quick-settings.quick-settings.quick-settings .quick-toggle-has-menu .quick-toggle-menu-button:checked {
+ background-color: transparent !important; background-image: none !important;
+ border: 0 solid transparent !important; box-shadow: none !important;
+ margin: 0; color: @TEXT@ !important;
+}
+.quick-settings.quick-settings.quick-settings .quick-toggle-has-menu .quick-toggle { border-radius: 11px 0 0 11px; }
+.quick-settings.quick-settings.quick-settings .quick-toggle-has-menu .quick-toggle-menu-button { border-radius: 0 11px 11px 0; }
+.quick-settings.quick-settings.quick-settings .quick-toggle-has-menu .quick-toggle:hover,
+.quick-settings.quick-settings.quick-settings .quick-toggle-has-menu .quick-toggle-menu-button:hover {
+ background-color: rgba(255,255,255,0.045) !important;
+}
+.quick-settings.quick-settings.quick-settings .quick-toggle-has-menu .quick-toggle:focus,
+.quick-settings.quick-settings.quick-settings .quick-toggle-has-menu .quick-toggle-menu-button:focus {
+ box-shadow: inset 0 0 0 1px @EDGE@ !important;
+}
+.quick-settings.quick-settings.quick-settings .quick-toggle-has-menu .quick-toggle-separator {
+ width: 0; background-color: transparent !important; margin: 0;
+}
