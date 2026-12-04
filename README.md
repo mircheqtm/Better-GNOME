@@ -47,6 +47,8 @@ Features are controlled through the appearance panel. Shared surfaces and dimens
 Read [installation and complete rollback](docs/INSTALL.md) first. The installer is user-local and does not download dependencies. A compatible Blur my Shell and User Themes must already be installed.
 
 ```sh
+git clone https://github.com/mircheqtm/mirc.git
+cd mirc
 python3 tools/install.py --check
 python3 tools/install.py
 ```
@@ -75,4 +77,4 @@ See [contribution rules](CONTRIBUTING.md) and the [PR template](.github/PULL_REQ
 - Original mirc code — **GPL-3.0-or-later**, see [LICENSE](LICENSE).
 - GNOME, GTK, libadwaita, Ubuntu and Yaru remain the work of their respective projects. Their icons and identity are not claimed as our own.
 
-No personal configuration state or brightness/GRUB repair is shipped. This source snapshot is prepared for publication as an experimental build, not a stable release.
+No personal configuration state or brightness/GRUB repair is shipped. Published as an experimental source snapshot, not a stable release.
