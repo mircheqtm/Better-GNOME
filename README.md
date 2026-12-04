@@ -6,6 +6,8 @@ A focused appearance layer for GNOME: compact opaque headers, quieter controls, 
 
 > Experimental · developed on Ubuntu 26.04.1 / GNOME 50.1 / Wayland · no stable release yet
 
+![Better-GNOME desktop: Overview, applications and Quick Settings](docs/images/desktop-hero.png)
+
 ## Before / after
 
 | Before | Better-GNOME |
